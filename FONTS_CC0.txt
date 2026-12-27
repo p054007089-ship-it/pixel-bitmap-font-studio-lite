@@ -1,0 +1,3 @@
+The two bundled pixel fonts (fonts/arcade_5x7_crisp.* and fonts/dungeon_6x8_bold.*) are dedicated to the public domain under
+CC0 1.0 Universal: https://creativecommons.org/publicdomain/zero/1.0/ - use them in any project with no attribution.
+The linter script is released under the MIT License (see LICENSE).
