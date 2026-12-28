@@ -8,7 +8,7 @@ Two crisp, **zero-AI-art CC0 1.0 pixel bitmap fonts** (full printable ASCII `32-
 <p align="center">
   <strong><a href="https://p054007089.itch.io/pixel-bitmap-font-studio" target="_blank" rel="noopener">▶ Edit Glyphs Live in the Free Browser Studio on itch.io</a></strong>
   &nbsp;&middot;&nbsp;
-  <a href="https://hocheung5.gumroad.com/l/pixel-bitmap-font-studio/LAUNCH" target="_blank" rel="noopener">Pro Pack: 10 CC0 Fonts + Clean/Outlined + Godot 4/Unity + Offline Studio ($4.99 w/ Code LAUNCH, Reg. $6.99)</a>
+  <a href="https://p054007089.itch.io/pixel-bitmap-font-studio" target="_blank" rel="noopener">Pro Pack: 10 CC0 Fonts + Clean/Outlined + Godot 4/Unity + Offline Studio ($4.99 w/ Code LAUNCH, Reg. $6.99)</a>
 </p>
 
 <p align="center">
@@ -25,7 +25,7 @@ python3 bmfont_lint.py path/to/font.fnt
 
 ## Lite (Free) vs. Optional Pro Pack
 
-| Capability | Lite (this repo) | [Pro Pack ($4.99 w/ `LAUNCH`, Reg. $6.99)](https://hocheung5.gumroad.com/l/pixel-bitmap-font-studio/LAUNCH) |
+| Capability | Lite (this repo) | [Pro Pack ($4.99 on itch.io)](https://p054007089.itch.io/pixel-bitmap-font-studio) |
 | :--- | :---: | :---: |
 | 2 CC0 pixel fonts (PNG + `.fnt` + JSON) + `bmfont_lint.py` | Included | Included |
 | **10 pixel bitmap style variants** (ASCII `32-126`, clean + **1px outlined PNG**) | — | **Included** |
