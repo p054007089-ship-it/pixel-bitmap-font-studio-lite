@@ -25,7 +25,7 @@ python3 bmfont_lint.py path/to/font.fnt
 
 ## Lite (Free) vs. Optional Pro Pack
 
-| Capability | Lite (this repo) | [Pro Pack ($4.99 on itch.io)](https://p054007089.itch.io/pixel-bitmap-font-studio) |
+| Capability | Lite (this repo) | [Pro Pack ($1.99 on itch.io)](https://p054007089.itch.io/pixel-bitmap-font-studio) |
 | :--- | :---: | :---: |
 | 2 CC0 pixel fonts (PNG + `.fnt` + JSON) + `bmfont_lint.py` | Included | Included |
 | **10 pixel bitmap style variants** (ASCII `32-126`, clean + **1px outlined PNG**) | — | **Included** |
