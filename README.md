@@ -8,7 +8,7 @@ Two crisp, **zero-AI-art CC0 1.0 pixel bitmap fonts** (full printable ASCII `32-
 <p align="center">
   <strong><a href="https://p054007089.itch.io/pixel-bitmap-font-studio" target="_blank" rel="noopener">▶ Edit Glyphs Live in the Free Browser Studio on itch.io</a></strong>
   &nbsp;&middot;&nbsp;
-  <a href="https://p054007089.itch.io/pixel-bitmap-font-studio" target="_blank" rel="noopener">Pro Pack: 10 CC0 Fonts + Clean/Outlined + Godot 4/Unity + Offline Studio ($4.99 w/ Code LAUNCH, Reg. $6.99)</a>
+  <a href="https://p054007089.itch.io/pixel-bitmap-font-studio" target="_blank" rel="noopener">Pro Pack: 10 CC0 Fonts + Clean/Outlined + Godot 4/Unity + Offline Studio ($1.99 w/ Code LAUNCH, Reg. $6.99)</a>
 </p>
 
 <p align="center">
